@@ -696,8 +696,8 @@
       normal: { ratio: 0.65, stepDelay: 320 },
       fast: { ratio: 0.85, stepDelay: 180 },
     };
-    const cfg = speedMap[settings.scrollSpeed] || speedMap.normal;
-    const timeoutMs = Math.max(2000, (Number(settings.imageTimeoutSec) || 12) * 1000);
+    const cfg = speedMap[settings.scrollSpeed] || speedMap[DEFAULT_SETTINGS.scrollSpeed];
+    const timeoutMs = Math.max(2000, (Number(settings.imageTimeoutSec) || DEFAULT_SETTINGS.imageTimeoutSec) * 1000);
 
     // Ensure initial content & images begin loading
     await waitForThreadContent(Math.min(timeoutMs, 6000), token);

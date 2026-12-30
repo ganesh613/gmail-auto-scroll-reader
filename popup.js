@@ -77,7 +77,7 @@ function readSettingsFromUI() {
     maxDelaySec,
     scrollSpeed: ['slow', 'normal', 'fast'].includes(els.scrollSpeed.value)
       ? els.scrollSpeed.value
-      : 'normal',
+      : DEFAULT_SETTINGS.scrollSpeed,
     clickDisplayImages: Boolean(els.clickDisplayImages.checked),
     skipReadWhenStarting: Boolean(els.skipReadWhenStarting.checked),
     onlyToday: Boolean(els.onlyToday.checked),
