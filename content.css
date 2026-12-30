@@ -1,0 +1,118 @@
+.gasr-hud {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 2147483640;
+  width: 280px;
+  background: #1f2937;
+  color: #f9fafb;
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 12.5px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.gasr-hud.gasr-hidden {
+  display: none;
+}
+
+.gasr-hud-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.gasr-hud-title {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-weight: 600;
+  font-size: 12.5px;
+}
+
+.gasr-hud-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #9ca3af;
+}
+
+.gasr-hud-dot.running {
+  background: #34d399;
+}
+
+.gasr-hud-dot.paused {
+  background: #fbbf24;
+}
+
+.gasr-hud-dot.error {
+  background: #f87171;
+}
+
+.gasr-hud-count {
+  font-weight: 700;
+  font-size: 12.5px;
+  color: #93c5fd;
+}
+
+.gasr-hud-msg {
+  font-size: 11.5px;
+  color: #d1d5db;
+  line-height: 1.35;
+  margin-bottom: 8px;
+  max-height: 32px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.gasr-hud-bar {
+  height: 4px;
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.gasr-hud-bar-fill {
+  height: 100%;
+  background: #60a5fa;
+  transition: width 0.25s ease;
+}
+
+.gasr-hud-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.gasr-hud-btn {
+  flex: 1;
+  border: none;
+  border-radius: 7px;
+  padding: 6px 8px;
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #f9fafb;
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.gasr-hud-btn:hover {
+  background: rgba(255, 255, 255, 0.24);
+}
+
+.gasr-hud-btn.gasr-stop {
+  background: rgba(239, 68, 68, 0.25);
+  color: #fecaca;
+}
+
+.gasr-hud-btn.gasr-stop:hover {
+  background: rgba(239, 68, 68, 0.4);
+}
+
+.gasr-hud-btn.gasr-close {
+  flex: 0 0 auto;
+  padding: 6px 9px;
+}
